@@ -1,0 +1,5 @@
+Uppgift 2.3.8
+Förklara med ett eget exempel varför tydliga variabelnamn, konstanter och lagom många kommentarer gör kod lättare att underhålla.
+
+Lösningsförslag
+Ett namn som antalStudenter är tydligare än x. Konstanten const int godkandGrans = 30 gör att gränsen ändras på ett ställe. En kommentar bör förklara varför en ovanlig lösning valts, inte upprepa det som redan syns i en enkel kodrad.

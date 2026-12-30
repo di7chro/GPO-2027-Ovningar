@@ -1,0 +1,18 @@
+2.3 Listor och god programmeringssed
+--------------------------------------------------------------------------
+
+2.3.1  Skapa en List<string> med tre frukter och skriv ut alla med foreach.
+
+2.3.2  Skapa en tom lista med namn. Lägg till Anna och Erik och skriv ut Count.
+
+2.3.3  Skapa en lista med Mjölk, Ost, Bröd. Ta bort Ost med Remove och skriv ut listan.
+
+2.3.4  Skapa listan { 8, 3, 5, 1 }. Sortera med Sort och skriv ut talen.
+
+2.3.5  Läs ett namn från konsolen och kontrollera med Contains om det finns i listan Anna, Erik, Sara.
+
+2.3.6  Skapa en lista med fyra färger. Ta bort färgen på index 1 med RemoveAt och skriv ut de kvarvarande.
+
+2.3.7  Skapa Dictionary<string, int> med Anna:10 och Erik:15. Fråga efter ett namn och visa poängen om nyckeln finns, annars ett meddelande.
+
+2.3.8  Förklara med ett eget exempel varför tydliga variabelnamn, konstanter och lagom många kommentarer gör kod lättare att underhålla.

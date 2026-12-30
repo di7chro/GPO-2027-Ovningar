@@ -1,0 +1,5 @@
+Uppgift 5.1.8
+Förklara skillnaden mellan syntaxfel, logiskt fel och körningsfel. Ge ett konkret C#-exempel på varje.
+
+Lösningsförslag
+Syntaxfel: saknat semikolon efter Console.WriteLine("Hej") ger kompileringsfel. Logiskt fel: if (poang > 50) när gränsen ska vara minst 50, programmet kör men ger fel svar. Körningsfel: int.Parse("hej") kastar FormatException under körning. Syntaxfel rättas före körning, logiska fel hittas genom test och debuggning, och förväntade körningsfel kan hanteras med exempelvis try/catch.

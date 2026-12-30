@@ -1,0 +1,5 @@
+Uppgift 1.3.8
+Förklara skillnaden mellan en variabel och en konstant, samt varför datatypen char skiljer sig från string.
+
+Lösningsförslag
+En variabel kan tilldelas nya värden under körningen, medan en const-konstant inte kan ändras efter deklarationen. char representerar ett tecken, till exempel 'A', medan string representerar en följd av tecken, till exempel "Anna".

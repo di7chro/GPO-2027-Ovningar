@@ -1,0 +1,18 @@
+1.5 Styrsatser och debuggning
+--------------------------------------------------------------------------
+
+1.5.1  Fråga efter en ålder. Skriv Myndig om åldern är minst 18, annars Inte myndig. Anta giltigt heltal.
+
+1.5.2  Läs in ett heltal. Skriv Positivt, Negativt eller Noll beroende på värdet.
+
+1.5.3  Läs in ett provresultat 0–50. Skriv VG vid minst 40, G vid minst 25, annars U. Anta giltigt intervall.
+
+1.5.4  Fråga efter temperatur. Skriv Frost om den är under 0, annars Ingen frost.
+
+1.5.5  Fråga efter en bokstav a, b eller c. Använd switch för att skriva Apelsin, Banan respektive Citron. Annars skriv Okänt.
+
+1.5.6  Läs in ålder och om personen har biljett (ja/nej). Skriv Välkommen om åldern är minst 18 och svaret är ja. Annars skriv Nekad.
+
+1.5.7  Följ koden i Rider med breakpoint: int antal = 5; int pris = 20; int summa = antal * pris; Skriv sedan ut summa. Vilket värde får summa?
+
+1.5.8  Ett program använder if (poang > 50) för godkänt, men 50 poäng ska räcka. Beskriv hur du hittar felet med debuggern och rättar villkoret.

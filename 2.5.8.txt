@@ -1,0 +1,5 @@
+Uppgift 2.5.8
+Förklara varför variabeln text inte ändras av anropet text.ToUpper() om returvärdet inte sparas.
+
+Lösningsförslag
+string är oföränderlig (immutable). ToUpper() skapar och returnerar en ny sträng. Vill man behålla resultatet skriver man exempelvis text = text.ToUpper();.

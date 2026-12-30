@@ -1,0 +1,18 @@
+4.1 Filhantering
+--------------------------------------------------------------------------
+
+4.1.1  Skriv texten Hej från C# till filen hej.txt med File.WriteAllText.
+
+4.1.2  Läs innehållet i hej.txt med File.ReadAllText och skriv ut det. Anta att filen finns.
+
+4.1.3  Skriv tre namn på varsin rad till namn.txt med File.WriteAllLines.
+
+4.1.4  Läs namn.txt med File.ReadAllLines och skriv ut en numrerad lista. Anta att filen finns.
+
+4.1.5  Fråga efter ett filnamn. Kontrollera med File.Exists om filen finns och skriv ett passande meddelande.
+
+4.1.6  Skapa en enkel loggbok där användaren skriver en händelse som läggs till i logg.txt utan att tidigare rader försvinner.
+
+4.1.7  Skapa mappen MinMapp med Directory.CreateDirectory och skriv en fil data.txt i den. Använd Path.Combine.
+
+4.1.8  Skapa en fil personer.csv med raderna Anna,20 och Erik,25. Läs sedan filen och skriv ut namn och ålder med Split.

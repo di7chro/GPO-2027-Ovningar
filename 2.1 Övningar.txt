@@ -1,0 +1,18 @@
+2.1 Loopar och arrayer
+--------------------------------------------------------------------------
+
+2.1.1  Skriv talen 1 till 10 med en for-loop.
+
+2.1.2  Skriv en nedräkning från 5 till 1 med while.
+
+2.1.3  Använd do-while för att fråga efter ett ord tills användaren skriver stopp.
+
+2.1.4  Skapa en array med talen 4, 8, 2, 9, 5. Skriv ut alla med foreach.
+
+2.1.5  Summera talen i arrayen { 3, 7, 2, 8 } med en for-loop och skriv summan.
+
+2.1.6  Räkna hur många tal i arrayen { 2, 9, 12, 5, 18 } som är större än 10.
+
+2.1.7  Skapa en 2D-array med två rader och tre kolumner. Fyll den med 1 till 6 och skriv ut som ett rutnät.
+
+2.1.8  Skapa arrayen { 9, 1, 4, 2 }. Sortera den med Array.Sort och skriv ut värdena i ordning.

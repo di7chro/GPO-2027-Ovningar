@@ -1,0 +1,5 @@
+Uppgift 4.5.1
+Skriv pseudokod som beskriver hur man hittar det största talet i en array. Förklara hur du hanterar första värdet och varje jämförelse.
+
+Lösningsförslag
+1. Anta att arrayen inte är tom. 2. Sätt störst till första elementet. 3. Gå igenom återstående element. 4. Om ett element är större än störst, uppdatera störst. 5. Returnera störst.

@@ -1,0 +1,18 @@
+4.3 Skapa ett menyprogram
+--------------------------------------------------------------------------
+
+4.3.1  Skapa en meny som visar 1. Hälsa och 0. Avsluta. Menyn ska upprepas tills användaren väljer 0.
+
+4.3.2  Skapa en meny med valen a, b och 0. Använd switch för att skriva ut valt alternativ och ett felmeddelande för andra val. Upprepa tills 0.
+
+4.3.3  Skapa en meny med val 1 för att lägga till ett namn i en lista, val 2 för att visa alla namn och 0 för att avsluta.
+
+4.3.4  Skapa en meny med val 1 för att skriva ut ett slumpmässigt tal mellan 1 och 6 och 0 för att avsluta.
+
+4.3.5  Skapa en meny med val 1 för att öka en räknare, val 2 för att visa räknaren och 0 för att avsluta.
+
+4.3.6  Skapa en meny med val 1 för att rensa konsolen med Console.Clear, val 2 för att visa Hej och 0 för att avsluta.
+
+4.3.7  Skapa en meny där varje alternativ anropar en egen lokal metod: 1 ska hälsa, 2 ska visa datum och 0 avslutar.
+
+4.3.8  Utöka en meny för en inköpslista med val 1 Lägg till, 2 Visa, 3 Ta bort med varans namn och 0 Avsluta.

@@ -1,0 +1,5 @@
+Uppgift 4.5.8
+Beskriv minst fyra testfall för metoden HittaIndex: första elementet, sista elementet, saknat värde och tom array. Ange förväntade resultat.
+
+Lösningsförslag
+HittaIndex(new int[] { 2, 4, 6 }, 2) ska ge 0. HittaIndex(new int[] { 2, 4, 6 }, 6) ska ge 2. HittaIndex(new int[] { 2, 4, 6 }, 9) ska ge -1. HittaIndex(new int[] { }, 2) ska ge -1. Testerna täcker gränser och ett värde som saknas.

@@ -1,0 +1,5 @@
+Uppgift 3.1.8
+Förklara skillnaden mellan parameter och argument samt mellan void och en metod som returnerar int.
+
+Lösningsförslag
+En parameter deklareras i metodens definition, exempelvis int tal i Dubbla(int tal). Argumentet är det faktiska värdet vid anropet, exempelvis 7 i Dubbla(7). void betyder att metoden inte returnerar något värde; int innebär att den ska returnera ett heltal.

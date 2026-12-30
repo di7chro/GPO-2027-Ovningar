@@ -1,0 +1,5 @@
+Uppgift 1.1.8
+Förklara kort vad en IDE är, vad kompilering innebär och varför ett felmeddelande kan vara till hjälp.
+
+Lösningsförslag
+En IDE är en utvecklingsmiljö där man skriver, kör och felsöker kod, exempelvis Rider. Kompilering kontrollerar och översätter koden så att programmet kan köras. Felmeddelanden visar var ett problem upptäcktes och ger ledtrådar om vad som behöver rättas.

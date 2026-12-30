@@ -1,0 +1,18 @@
+3.1 Introduktion till metoder
+--------------------------------------------------------------------------
+
+3.1.1  Skapa en void-metod Halsa som skriver Hej!. Anropa den två gånger.
+
+3.1.2  Skapa en metod SkrivNamn som tar en string som parameter och skriver ut Hej följt av namnet. Anropa med Anna.
+
+3.1.3  Skapa en metod Dubbla som tar ett heltal och returnerar det dubbla. Anropa med 7.
+
+3.1.4  Skapa en metod Addera som tar två heltal och returnerar summan. Testa med 4 och 9.
+
+3.1.5  Skapa en metod ArMyndig som tar ålder och returnerar bool. Skriv ut resultatet för 17 och 20.
+
+3.1.6  Skapa en metod Kvadrat som tar ett heltal och returnerar dess kvadrat. Läs in ett tal och anropa metoden.
+
+3.1.7  Skapa en metod SkrivTreGanger som tar en text och skriver ut den tre gånger med en loop.
+
+3.1.8  Förklara skillnaden mellan parameter och argument samt mellan void och en metod som returnerar int.

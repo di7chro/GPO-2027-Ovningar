@@ -1,0 +1,5 @@
+Uppgift 3.3.8
+Förklara varför två lokala funktioner med samma namn men olika parametrar inte kan användas som överlagring i ett program med top-level statements.
+
+Lösningsförslag
+Lokala funktioner i samma omfång kan inte överlagras i C#. Metodöverlagring är möjlig för metoder som deklareras som medlemmar i en typ, men det ligger utanför dessa övningars top-level-upplägg. Ge de lokala funktionerna olika namn.

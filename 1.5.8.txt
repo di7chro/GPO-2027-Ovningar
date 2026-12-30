@@ -1,0 +1,5 @@
+Uppgift 1.5.8
+Ett program använder if (poang > 50) för godkänt, men 50 poäng ska räcka. Beskriv hur du hittar felet med debuggern och rättar villkoret.
+
+Lösningsförslag
+Sätt en breakpoint vid if-satsen och kör med poang = 50. Undersök värdet i Variables och stega över villkoret. Det är falskt eftersom 50 inte är större än 50. Ändra > till >= och testa 49, 50 och 51.

@@ -1,0 +1,18 @@
+3.5 Strängmetoder
+--------------------------------------------------------------------------
+
+3.5.1  Skapa en metod Langst som tar två strängar och returnerar den längsta. Testa med Hej och Programmering.
+
+3.5.2  Skapa en metod VandText som returnerar en text baklänges. Testa med Hej.
+
+3.5.3  Skapa en metod RaknaA som räknar hur många små a som finns i en text. Testa med banan.
+
+3.5.4  Skapa en metod DoljOrd som ersätter varje tecken i ett ord med *. Testa med hemligt.
+
+3.5.5  Skapa en metod Initialer som tar förnamn och efternamn och returnerar deras första bokstäver som versaler. Anta icke-tomma namn.
+
+3.5.6  Skapa en metod BaraSiffror som returnerar true om en icke-tom sträng bara innehåller siffror.
+
+3.5.7  Skapa en metod Kapitalisera som gör första bokstaven stor och resten små. Tom sträng ska ge tom sträng.
+
+3.5.8  Skapa en metod ArPalindrom som returnerar true om texten är likadan framifrån och bakifrån. Jämför exakt inklusive stora/små bokstäver.
